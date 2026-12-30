@@ -1,0 +1,6 @@
+node_modules/
+.remotion/
+out/
+job.json
+/*.mp4
+.DS_Store

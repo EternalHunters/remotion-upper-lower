@@ -1,0 +1,12 @@
+{
+  "easy-run": { "sourceFrame": 0, "frames": 120, "lane": "bottom", "description": "白色角色在平路上轻松奔跑，肩上带着木棍" },
+  "rock-block": { "sourceFrame": 362, "frames": 96, "lane": "bottom", "description": "白色角色遇巨石，硬推还不动，最后摔坐下来" },
+  "rock-work": { "sourceFrame": 447, "frames": 96, "lane": "bottom", "description": "白色角色起身找支点，反复压木棍撬石，尚未推开" },
+  "rock-move": { "sourceFrame": 487, "frames": 96, "lane": "bottom", "description": "白色角色继续用木棍和小石头作杠杆，巨石滚走" },
+  "bridge-build": { "sourceFrame": 130, "frames": 96, "lane": "bottom", "description": "白色角色遇到深坑，用木棍动手，树干落到坑上" },
+  "bridge-cross": { "sourceFrame": 191, "frames": 96, "lane": "bottom", "description": "白色角色踩上横在坑上的木桥，试着往前走" },
+  "door-reach": { "sourceFrame": 659, "frames": 96, "lane": "bottom", "description": "白色角色踩石过水，抵达并进入金色亮门" },
+  "sword": { "sourceFrame": 104, "frames": 96, "lane": "top", "description": "灰色角色在原地反复试剑，没有出发" },
+  "map": { "sourceFrame": 285, "frames": 96, "lane": "top", "description": "灰色角色坐在装备旁看地图" },
+  "armor": { "sourceFrame": 660, "frames": 96, "lane": "top", "description": "雪中，灰色角色在原地继续穿装备、戴头盔" }
+}
