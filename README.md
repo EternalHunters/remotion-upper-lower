@@ -1,18 +1,38 @@
 # 一句创意做火柴人上下对比
 
-在装好这个 Skill 的 AI 对话里说一句创意。AI 从已有火柴人素材里选动作，用 Remotion 合成竖屏 MP4。素材库能覆盖的创意，不用再上传视频。
+给一句创意，生成一条火柴人上下对比 MP4。自带镜头库，不用先准备两段视频。
+
+## 快速开始
+
+### 1. 安装 Skill
+
+macOS / Linux：把整个仓库克隆到个人 Skills 目录，Cursor 和 Codex 都能从这个位置读取：
+
+```bash
+mkdir -p ~/.agents/skills
+git clone https://github.com/EternalHunters/remotion-upper-lower.git ~/.agents/skills/remotion-upper-lower
+```
+
+不用 Git 也可以[下载 ZIP](https://github.com/EternalHunters/remotion-upper-lower/archive/refs/heads/main.zip)，把解压后的完整目录放到 `~/.agents/skills/`，改名为 `remotion-upper-lower`。不要只复制 `SKILL.md`，素材和渲染脚本也要保留。
+
+本机需要 Node.js 22 或更新的 LTS 版本和 `ffprobe`。如果要合成自己提供的视频，还需要 `ffmpeg`。首次渲染可能下载 Remotion 依赖和浏览器。
+
+### 2. 在 AI 对话里调用
+
+- **Cursor Agent**：输入 `/`，搜索并选中 `remotion-upper-lower`。
+- **Codex CLI / IDE 扩展**：输入 `$`，搜索并选中 `remotion-upper-lower`；也可以用 `/skills` 打开技能列表。
+
+选中后，在同一条消息里说你的创意。例如：
 
 > 做个火柴人上下对比：同一份作业，一个先玩游戏再赶作业，一个做完再安心玩。
 
-这句会复现 14 秒样片《先玩，还是先做任务？》：上下是同一份作业、同一个游戏、同一个截止时间。上面先玩，最后暂停游戏赶作业；下面先提交，最后拿起手柄安心玩。
+**结果**：AI 会渲染 14 秒样片《先玩，还是先做任务？》，并返回 MP4 路径。不用上传视频、打开 Studio 或手写分镜。
 
-## 安装一次
+想试别的创意，就换一句：
 
-1. 下载或克隆这个仓库。复制**整个仓库目录**到客户端的个人 Skills 目录，目录名保留 `remotion-upper-lower`，不要只复制 `SKILL.md`。
-   - Cursor：`~/.cursor/skills/remotion-upper-lower/`
-   - 支持用户级 `.agents/skills` 的客户端：`~/.agents/skills/remotion-upper-lower/`
-2. 本机需有 Node.js 22 或更新 LTS 和 `ffprobe`；合成自己提供的两段视频还需 `ffmpeg`。首次运行可能联网下载 Remotion 依赖和渲染浏览器。
-3. 在装好 Skill 的 AI 对话里说创意即可。不用打开 Studio，也不用手写分镜或命令。
+> 两个火柴人面对同一块石头：上面徒手硬推却推不动，下面用木棍把石头撬走。
+
+如果技能列表找不到它，先确认 `~/.agents/skills/remotion-upper-lower/SKILL.md` 存在，再重启客户端。调用方式参考 [Cursor Agent Skills](https://cursor.com/docs/context/skills) 和 [Codex Skills](https://learn.chatgpt.com/docs/build-skills#how-codex-uses-skills)。
 
 ## 能做什么
 
